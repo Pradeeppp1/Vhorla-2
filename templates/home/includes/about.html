@@ -1,0 +1,15 @@
+{% extends "master/base.html" %}
+{% load static %}
+
+{% block extra_head %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+  {% include "home/includes/about_section.html" %}
+{% endblock %}
+
+{% block extra_scripts %}
+{{ block.super }}
+<script src="{% static 'js/about.js' %}"></script>
+{% endblock %}

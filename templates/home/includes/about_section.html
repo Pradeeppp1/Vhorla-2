@@ -1,0 +1,103 @@
+{% load static %}
+
+<!-- About Section -->
+<section class="about-section" id="about">
+  <div class="about-image">
+    <img src="{% static 'images/image.png' %}" alt="About Vohrla" class="about-photo">
+  </div>
+  <div class="about-content">
+    <h3>About Vohrla</h3>
+    <h2>Built For Students, Powered By Community</h2>
+    <p>Vohrla is the student-first marketplace for trading merch, booking services, and discovering campus
+      opportunities. We champion sustainable resale, highlight student makers, and keep every transaction personal and
+      trustworthy.</p>
+
+    <div class="about-highlights">
+      <div>
+        <strong>Campus-focused</strong>
+        <p>Curated by real students for genuine campus needs.</p>
+      </div>
+      <div>
+        <strong>Safe & Verified</strong>
+        <p>Profile checks, ratings, and transparent messaging.</p>
+      </div>
+      <div>
+        <strong>Give-Back Built In</strong>
+        <p>2% of every sale goes to student-led causes.</p>
+      </div>
+    </div>
+
+    <a class="btn-about" href="{% url 'contact' %}">
+      Talk to us
+      <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section class="skills-section">
+  <div class="skills-grid">
+    <div class="skills-content">
+      <h2>What Drives Us</h2>
+      <p>We’re building more than a store. Vohrla is a collaboration hub where students share skills, test ideas, and
+        support one another’s hustle.</p>
+
+      <div class="skill-item">
+        <div class="skill-header">
+          <span>Marketplace Rating</span>
+          <span>92%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-progress" data-progress="92"></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-header">
+          <span>Charity Per Purchase</span>
+          <span>2%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-progress" data-progress="40"></div>
+        </div>
+      </div>
+
+      <div class="skill-item">
+        <div class="skill-header">
+          <span>Campus Engagement</span>
+          <span>77%</span>
+        </div>
+        <div class="skill-bar">
+          <div class="skill-progress" data-progress="77"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number" data-target="20" data-suffix="+">0+</div>
+        <div class="stat-label">Charity Drives</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="1000" data-suffix="+">0+</div>
+        <div class="stat-label">Active Listings</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="300" data-suffix="+">0+</div>
+        <div class="stat-label">Happy Sellers</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-target="64">0</div>
+        <div class="stat-label">Campus Partners</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h3>Join Vohrla</h3>
+  <h2>From late-night snack runs to capstone collabs—Vohrla keeps campus commerce moving.</h2>
+  <a class="btn-about" href="{% url 'store' %}">Browse Marketplace</a>
+</section>
+
